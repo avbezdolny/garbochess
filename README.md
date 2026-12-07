@@ -5,6 +5,7 @@ Very needed for scripting. Just could not find better.
 
 Implementation options:
 * Lua
+* Pascal
 * Python
 * GDScript
 
