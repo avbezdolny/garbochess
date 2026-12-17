@@ -10,9 +10,9 @@
 -- Very needed for scripting. Just could not find better.
 --
 
--- require "bit"
-require("modules/nobitop")
-bit = bitwises.bitwises
+bit = require "bit"
+--require("nobitop")
+--bit = bitwises.bitwises
 
 g_timeout = 30;		-- can set maximum seconds for analysing
 g_maxfinCnt = 100000;	-- can set limit of moves to analyse
